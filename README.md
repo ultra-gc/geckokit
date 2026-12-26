@@ -4,6 +4,9 @@ Tools to build and test GameCube mods. Geckokit compiles a mod's C code into the
 against the retail disc, and writes a new disc without extracting the ISO. It also has the helpers for a `boot.dol`
 that patches the untouched disc in memory, and runs automated tests in Dolphin with Python scripting.
 
+It's an unofficial project without any ties to Nintendo, and it comes without games. You need your own copy of a game to
+use it. We don't support piracy.
+
 Geckokit has no game-specific code. Each game repo includes it as the submodule `geckokit/`:
 
 - [mkdd-ultra](https://github.com/ultra-gc/mkdd-ultra): Double Dash Ultra
@@ -144,9 +147,11 @@ and the game's `game.ld`. The MKDD decompilation only has PAL names, so for the 
 geckokit/research/ghidra -postScript Decompile.java <out.c> <address or name>...` writes the decompiled C. `ListAt`,
 `RefsTo`, `Funcs` and `FindText` are run the same way.
 
-## Working on geckokit
+## Contributing
 
-See `CONTRIBUTING.md`.
+Bug reports and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
 
 GPLv3 (`LICENSE`). `geckokit/graphics/bti.py` keeps LagoLunatic's MIT notice and `graphics/fonts/` the Spleen font's
 BSD license.
